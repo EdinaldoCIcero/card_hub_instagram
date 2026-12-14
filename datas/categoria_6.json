@@ -1,0 +1,17 @@
+{
+  "cards": [
+    {
+      "id": "card-1",
+      "icone": "✨",
+      "cardImagem": "img/cover_God_Of_War.jpeg",
+      "cardImagemAlt": "",
+      "titulo": "God of War 1",
+      "resumo": "Toque para ver detalhes",
+      "midiaTipo": "imagem",
+      "midiaUrl": "img/god-of-war-review-01.jpg",
+      "descricao": "Grnado jogo do Ps2",
+      "botaoTexto": "",
+      "url": ""
+    }
+  ]
+}

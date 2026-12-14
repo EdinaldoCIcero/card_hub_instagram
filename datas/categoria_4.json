@@ -1,0 +1,17 @@
+{
+  "cards": [
+    {
+      "id": "card ss",
+      "icone": "✨",
+      "cardImagem": "",
+      "cardImagemAlt": "",
+      "titulo": "Demons sss",
+      "resumo": "Toque para ver detalhes",
+      "midiaTipo": "nenhum",
+      "midiaUrl": "",
+      "descricao": "",
+      "botaoTexto": "Acessar",
+      "url": ""
+    }
+  ]
+}

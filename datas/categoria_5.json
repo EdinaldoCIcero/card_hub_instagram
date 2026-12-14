@@ -1,0 +1,43 @@
+{
+  "cards": [
+    {
+      "id": "card-1",
+      "icone": "✨",
+      "cardImagem": "img/resident_evil_4_remaker_cover.jpg",
+      "cardImagemAlt": "",
+      "titulo": "Resident Evil 4 Remaker",
+      "resumo": "",
+      "midiaTipo": "imagem",
+      "midiaUrl": "img/resident_evil_4_remaker_back.jpg",
+      "descricao": "Resident Evil 4 é um clássico de survival horror e ação da Capcom, lançado originalmente em 2005 e reimaginado em um aclamado remake em março de 2023. A história acompanha Leon S. Kennedy, seis anos após Raccoon City, em uma missão para resgatar Ashley Graham, filha do presidente dos EUA, em um vilarejo isolado na Europa dominado por aldeões infectados",
+      "botaoTexto": "",
+      "url": ""
+    },
+    {
+      "id": "card-2",
+      "icone": "✨",
+      "cardImagem": "",
+      "cardImagemAlt": "",
+      "titulo": "Dark Souls",
+      "resumo": "Toque para ver detalhes",
+      "midiaTipo": "nenhum",
+      "midiaUrl": "",
+      "descricao": "",
+      "botaoTexto": "Acessar",
+      "url": ""
+    },
+    {
+      "id": "card-3",
+      "icone": "✨",
+      "cardImagem": "",
+      "cardImagemAlt": "",
+      "titulo": "Burnout 3",
+      "resumo": "Toque para ver detalhes",
+      "midiaTipo": "nenhum",
+      "midiaUrl": "",
+      "descricao": "",
+      "botaoTexto": "Acessar",
+      "url": ""
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "cards": [
+    
+    {
+      "id": "capa-arte",
+      "cardImagem": "img/background.jpg",
+      "cardImagemAlt": "Arte do projeto em destaque",
+      "icone": "🎨",
+      "titulo": "Projeto com Capa",
+      "resumo": "Card em formato de imagem",
+      "midiaTipo": "imagem",
+      "midiaUrl": "img/background.jpg",
+      "descricao": "Descrição completa que aparece dentro do modal.",
+      "botaoTexto": "Acessar Projeto",
+      "url": "https://exemplo.com"
+    },
+
+    {
+      "id": "projeto-1",
+      "icone": "🎮",
+      "titulo": "Meu Jogo em Destaque",
+      "resumo": "Toque para ver prévia e acessar",
+      "midiaTipo": "imagem",
+      "midiaUrl": "img/background.jpg",
+      "descricao": "Uma prévia rápida do projeto. Aqui entra uma descrição curta do que é, como jogar ou o que você vai encontrar ao abrir o link.",
+      "botaoTexto": "Acessar Projeto",
+      "url": "https://itch.io"
+    },
+
+    {
+      "id": "demo-video",
+      "icone": "🎬",
+      "titulo": "Clipe / Gameplay Curto",
+      "resumo": "Assista à prévia no modal",
+      "midiaTipo": "video",
+      "midiaUrl": "",
+      "descricao": "Se você colocar o caminho de um vídeo .mp4 curto em midiaUrl, ele toca aqui no topo do modal para celular.",
+      "botaoTexto": "Ver Mais",
+      "url": "https://youtube.com"
+    },
+    {
+      "id": "ferramentas",
+      "icone": "🛠️",
+      "titulo": "Ferramentas & Scripts",
+      "resumo": "Utilitários e experimentos",
+      "midiaTipo": "nenhum",
+      "midiaUrl": "",
+      "descricao": "Coleção de ferramentas, testes e códigos organizados para facilitar o dia a dia de criação.",
+      "botaoTexto": "Abrir Repositório",
+      "url": "https://github.com"
+    }
+  ]
+  
+  
+}

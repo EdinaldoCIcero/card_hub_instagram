@@ -1,0 +1,315 @@
+:root {
+  --fundo-base: #0b0e17;
+  --degrade-1: rgba(110, 138, 255, 0.28);
+  --degrade-2: rgba(186, 95, 255, 0.22);
+  --degrade-3: rgba(32, 201, 151, 0.14);
+  --card-bg: rgba(22, 27, 42, 0.88);
+  --card-borda: rgba(255, 255, 255, 0.12);
+  --texto: #f5f7fb;
+  --texto-sec: #a7b1c6;
+  --destaque: #7c9cff;
+
+  --bg-img-url: none;
+  --bg-img-pos: center center;
+  --bg-img-size: cover;
+  --bg-img-blur: 0px;
+  --bg-img-opacity: 0.25;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  min-height: 100dvh;
+  background-color: var(--fundo-base);
+  background-image:
+    radial-gradient(circle at 15% 15%, var(--degrade-1), transparent 48%),
+    radial-gradient(circle at 85% 25%, var(--degrade-2), transparent 50%),
+    radial-gradient(circle at 50% 90%, var(--degrade-3), transparent 52%);
+  color: var(--texto);
+  overflow-x: hidden;
+  display: flex;
+  justify-content: center;
+}
+
+/* Camada opcional de imagem de fundo centralizada e/ou com blur */
+.camada-fundo {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: var(--bg-img-url);
+  background-position: var(--bg-img-pos);
+  background-size: var(--bg-img-size);
+  background-repeat: no-repeat;
+  filter: blur(var(--bg-img-blur));
+  opacity: var(--bg-img-opacity);
+  transform: scale(1.04);
+}
+
+.app-mobile {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 460px;
+  padding: 24px 0 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.topo-avatar {
+  padding: 0 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.topo-avatar img {
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--destaque);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+}
+
+.badge-status {
+  font-size: 12px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(124, 156, 255, 0.16);
+  color: var(--destaque);
+}
+
+.topo-avatar p {
+  font-size: 14px;
+  color: var(--texto-sec);
+}
+
+
+/* Buttoes de categorias */
+
+.categorias-bar {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0 16px;
+}
+
+
+.cat-btn {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--card-borda);
+  color: var(--texto-sec);
+  border-radius: 999px;
+  padding: 7px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.cat-btn:hover {
+  color: var(--texto);
+  border-color: rgba(255, 255, 255, 0.25);
+}
+
+.cat-btn.ativo {
+  background: rgba(124, 156, 255, 0.18);
+  border-color: var(--destaque);
+  color: var(--texto);
+}
+
+
+
+/* Carrossel centralizado com foco no card do meio */
+.secao-carrossel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.carrossel {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding: 10px calc(50% - 135px);
+  scrollbar-width: none;
+}
+
+.carrossel::-webkit-scrollbar {
+  display: none;
+}
+
+.slide-card {
+  flex: 0 0 270px;
+  min-height: 350px; /* Aumente ou diminua esse valor aqui (ex: 240px, 280px, 320px) */
+  scroll-snap-align: center;
+  background: var(--card-bg);
+  border: 1px solid var(--card-borda);
+  border-radius: 24px;
+  padding: 26px 26px; /* Mais respiro em cima e embaixo */
+  text-align: center;
+  color: var(--texto);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center; /* Centraliza ícone, título e resumo na vertical */
+  gap: 10px;
+  transition: transform 0.25s ease, opacity 0.25s ease, border-color 0.25s ease;
+  opacity: 0.42;
+  transform: scale(0.9);
+  backdrop-filter: blur(12px);
+}
+
+.slide-card.ativo {
+  opacity: 1;
+  transform: scale(1);
+  border-color: var(--destaque);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.45);
+}
+
+.slide-icone {
+  font-size: 32px;
+  line-height: 1.1;
+}
+
+.slide-card strong {
+  font-size: 16px;
+}
+
+.slide-card span {
+  font-size: 13px;
+  color: var(--texto-sec);
+}
+
+.indicadores {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+
+.ponto {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.25);
+  transition: width 0.2s ease, background 0.2s ease;
+}
+
+.ponto.ativo {
+  width: 20px;
+  background: var(--destaque);
+}
+
+.slide-card--imagem {
+  padding: 0;
+  overflow: hidden;
+  justify-content: stretch;
+  gap: 0;
+}
+
+.slide-midia-cheia {
+  width: 100%;
+  height: 100%;
+  min-height: inherit;
+  display: flex;
+}
+
+.slide-midia-cheia img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+
+
+/* Modal */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  background: rgba(0, 0, 0, 0.72);
+  backdrop-filter: blur(6px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+}
+
+.modal-backdrop.aberto {
+  display: flex;
+}
+
+.modal-card {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  background: #141926;
+  border: 1px solid var(--card-borda);
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+}
+
+.modal-fechar {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 2;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(0, 0, 0, 0.65);
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.modal-midia img,
+.modal-midia video {
+  width: 100%;
+  max-height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.modal-corpo {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.modal-corpo p {
+  font-size: 14px;
+  color: var(--texto-sec);
+  line-height: 1.45;
+}
+
+.modal-botao {
+  margin-top: 6px;
+  text-align: center;
+  text-decoration: none;
+  background: var(--destaque);
+  color: #fff;
+  font-weight: 600;
+  padding: 12px 16px;
+  border-radius: 14px;
+}

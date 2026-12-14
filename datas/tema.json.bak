@@ -1,0 +1,20 @@
+{
+  "cores": {
+    "fundoBase": "#0b0e17",
+    "degrade1": "rgba(110, 138, 255, 0.28)",
+    "degrade2": "rgba(186, 95, 255, 0.22)",
+    "degrade3": "rgba(32, 201, 151, 0.14)",
+    "cardBg": "rgba(22, 27, 42, 0.88)",
+    "cardBorda": "rgba(255, 255, 255, 0.12)",
+    "texto": "#f5f7fb",
+    "textoSecundario": "#a7b1c6",
+    "destaque": "#7c9cff"
+  },
+  "fundoImagem": {
+    "ativa": false,
+    "url": "assets/fundo.jpg",
+    "centralizada": true,
+    "blurPx": 10,
+    "opacidade": 0.25
+  }
+}

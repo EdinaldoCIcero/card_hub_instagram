@@ -1,0 +1,47 @@
+{
+  "perfil": {
+    "avatar": "img/avatar.png",
+    "nome": "Edinaldo CardShelf",
+    "subtitulo": "Projetos, links, filmes e livros",
+    "status": "Online"
+  },
+  "categorias": [
+    {
+      "id": "links",
+      "label": "Links",
+      "icone": "🔗",
+      "arquivo": "datas/links.json"
+    },
+    {
+      "id": "filmes",
+      "label": "Filmes",
+      "icone": "🎬",
+      "arquivo": "datas/filmes.json"
+    },
+    {
+      "id": "livros",
+      "label": "Livros",
+      "icone": "📚",
+      "arquivo": "datas/livros.json"
+    },
+    {
+      "id": "animes",
+      "label": "Animes",
+      "icone": "✨",
+      "arquivo": "datas/categoria_4.json"
+    },
+    {
+      "id": "jogos-favoritos",
+      "label": "Jogos",
+      "icone": "✨",
+      "arquivo": "datas/categoria_5.json"
+    },
+    {
+      "id": "jogos_ps2",
+      "label": "Jogo PS2",
+      "icone": "✨",
+      "arquivo": "datas/categoria_6.json"
+    }
+  ],
+  "cards": []
+}
