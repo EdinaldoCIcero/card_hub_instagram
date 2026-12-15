@@ -1,58 +1,30 @@
 {
   "cards": [
-    
+    {
+      "id": "filme_01",
+      "icone": "",
+      "cardImagem": "https://br.web.img2.acsta.net/c_310_420/medias/nmedia/18/91/79/19/20163665.jpg",
+      "cardImagemAlt": "",
+      "titulo": "Homem de Ferro",
+      "resumo": "Card em formato de imagem",
+      "midiaTipo": "imagem",
+      "midiaUrl": "https://conteudo.imguol.com.br/c/entretenimento/85/2018/04/25/homem-de-ferro-3-1524693614901_v2_615x300.png",
+      "descricao": "O Homem de Ferro é a identidade heroica de Tony Stark, um empresário e inventor genial que usa armaduras de alta tecnologia para combater o crime e defender o mundo",
+      "botaoTexto": "https://conteudo.imguol.com.br/c/entretenimento/85/2018/04/25/homem-de-ferro-3-1524693614901_v2_615x300.png",
+      "url": ""
+    },
     {
       "id": "capa-arte",
+      "icone": "🎨",
       "cardImagem": "img/background.jpg",
       "cardImagemAlt": "Arte do projeto em destaque",
-      "icone": "🎨",
       "titulo": "Projeto com Capa",
       "resumo": "Card em formato de imagem",
       "midiaTipo": "imagem",
-      "midiaUrl": "img/background.jpg",
+      "midiaUrl": "https://conteudo.imguol.com.br/c/entretenimento/85/2018/04/25/homem-de-ferro-3-1524693614901_v2_900x506.png",
       "descricao": "Descrição completa que aparece dentro do modal.",
       "botaoTexto": "Acessar Projeto",
       "url": "https://exemplo.com"
-    },
-    
-    {
-      "id": "capa-arte",
-      "cardImagem": "img/background.jpg",
-      "cardImagemAlt": "Arte do projeto em destaque",
-      "icone": "🎨",
-      "titulo": "Projeto com Capa",
-      "resumo": "Card em formato de imagem",
-      "midiaTipo": "imagem",
-      "midiaUrl": "img/background.jpg",
-      "descricao": "Descrição completa que aparece dentro do modal.",
-      "botaoTexto": "Acessar Projeto",
-      "url": "https://exemplo.com"
-    },
-
-    
-    {
-      "id": "demo-video",
-      "icone": "🎬",
-      "titulo": "Clipe / Gameplay Curto",
-      "resumo": "Assista à prévia no modal",
-      "midiaTipo": "video",
-      "midiaUrl": "",
-      "descricao": "Se você colocar o caminho de um vídeo .mp4 curto em midiaUrl, ele toca aqui no topo do modal para celular.",
-      "botaoTexto": "Ver Mais",
-      "url": "https://youtube.com"
-    },
-    {
-      "id": "ferramentas",
-      "icone": "🛠️",
-      "titulo": "Ferramentas & Scripts",
-      "resumo": "Utilitários e experimentos",
-      "midiaTipo": "nenhum",
-      "midiaUrl": "",
-      "descricao": "Coleção de ferramentas, testes e códigos organizados para facilitar o dia a dia de criação.",
-      "botaoTexto": "Abrir Repositório",
-      "url": "https://github.com"
     }
   ]
-  
-  
 }

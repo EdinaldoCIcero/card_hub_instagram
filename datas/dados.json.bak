@@ -1,8 +1,8 @@
 {
   "perfil": {
     "avatar": "img/avatar.png",
-    "nome": "Edinaldo CardShelf",
-    "subtitulo": "Projetos, links, filmes e livros",
+    "nome": "Edinaldo CardHub",
+    "subtitulo": "Links de projetos, Jogos, filmes e Animes",
     "status": "Online"
   },
   "categorias": [
@@ -17,12 +17,6 @@
       "label": "Filmes",
       "icone": "🎬",
       "arquivo": "datas/filmes.json"
-    },
-    {
-      "id": "livros",
-      "label": "Livros",
-      "icone": "📚",
-      "arquivo": "datas/livros.json"
     },
     {
       "id": "animes",

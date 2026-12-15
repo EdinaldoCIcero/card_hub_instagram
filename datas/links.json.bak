@@ -1,42 +1,43 @@
 {
   "cards": [
-    
     {
       "id": "capa-arte",
-      "cardImagem": "img/background.jpg",
+      "icone": "",
+      "cardImagem": "img/cardhub_cover_portifolio.png",
       "cardImagemAlt": "Arte do projeto em destaque",
-      "icone": "🎨",
-      "titulo": "Projeto com Capa",
-      "resumo": "Card em formato de imagem",
+      "titulo": "Portfolio",
+      "resumo": "meus projetos",
       "midiaTipo": "imagem",
-      "midiaUrl": "img/background.jpg",
-      "descricao": "Descrição completa que aparece dentro do modal.",
-      "botaoTexto": "Acessar Projeto",
-      "url": "https://exemplo.com"
+      "midiaUrl": "img/cardhub_back_portifolio.png",
+      "descricao": "Olá, me chamo Ednaldo. Sou apaixonado por tecnologia e estou sempre buscando aprender algo novo que possa agregar valor ao meu crescimento profissional. Acredito que a evolução constante é essencial e me dedico a entregar sempre o meu melhor em cada projeto.",
+      "botaoTexto": "Acessar",
+      "url": "https://edinaldocicero.github.io/My_portifolio_page/"
     },
-
     {
       "id": "projeto-1",
-      "icone": "🎮",
-      "titulo": "Meu Jogo em Destaque",
-      "resumo": "Toque para ver prévia e acessar",
+      "icone": "",
+      "cardImagem": "img/cardhub_cover_project_pokdex.png",
+      "cardImagemAlt": "",
+      "titulo": "Pokédex Mobile (PT-BR)",
+      "resumo": "",
       "midiaTipo": "imagem",
-      "midiaUrl": "img/background.jpg",
-      "descricao": "Uma prévia rápida do projeto. Aqui entra uma descrição curta do que é, como jogar ou o que você vai encontrar ao abrir o link.",
+      "midiaUrl": "img/cardhub_back_project_pokdex.png",
+      "descricao": "Uma Pokédex simples e responsiva feita com foco em visualização no celular, consumindo dados da PokéAPI e exibindo informações em português.",
       "botaoTexto": "Acessar Projeto",
-      "url": "https://itch.io"
+      "url": "https://edinaldocicero.github.io/PokeDex_Web_speed_project_IA/"
     },
-
     {
       "id": "demo-video",
-      "icone": "🎬",
-      "titulo": "Clipe / Gameplay Curto",
+      "icone": "",
+      "cardImagem": "img/cardhub_cover_3d_site_web.png",
+      "cardImagemAlt": "",
+      "titulo": "3D Web Site",
       "resumo": "Assista à prévia no modal",
-      "midiaTipo": "video",
-      "midiaUrl": "",
-      "descricao": "Se você colocar o caminho de um vídeo .mp4 curto em midiaUrl, ele toca aqui no topo do modal para celular.",
-      "botaoTexto": "Ver Mais",
-      "url": "https://youtube.com"
+      "midiaTipo": "imagem",
+      "midiaUrl": "img/cardhub_back_3d_site_web.png",
+      "descricao": "Uma landing page moderna e imersiva desenvolvida para apresentação de produto, utilizando animação 3D baseada em scroll (sequência de frames renderizados no Blender) e um design futurista em Dark Mode.",
+      "botaoTexto": "Acessar",
+      "url": "https://edinaldocicero.github.io/landing_page_3d_background/"
     },
     {
       "id": "ferramentas",
@@ -50,6 +51,4 @@
       "url": "https://github.com"
     }
   ]
-  
-  
 }

@@ -25,6 +25,19 @@
       "descricao": "",
       "botaoTexto": "Acessar",
       "url": ""
+    },
+    {
+      "id": "card-3",
+      "icone": "✨",
+      "cardImagem": "",
+      "cardImagemAlt": "",
+      "titulo": "Burnout 3",
+      "resumo": "Toque para ver detalhes",
+      "midiaTipo": "nenhum",
+      "midiaUrl": "",
+      "descricao": "",
+      "botaoTexto": "Acessar",
+      "url": ""
     }
   ]
 }

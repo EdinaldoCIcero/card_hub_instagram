@@ -1,0 +1,30 @@
+{
+  "cards": [
+    {
+      "id": "filme_01",
+      "icone": "##@",
+      "cardImagem": "",
+      "cardImagemAlt": "",
+      "titulo": "Homem de Ferro",
+      "resumo": "Card em formato de imagem",
+      "midiaTipo": "imagem",
+      "midiaUrl": "",
+      "descricao": "O Homem de Ferro é a identidade heroica de Tony Stark, um empresário e inventor genial que usa armaduras de alta tecnologia para combater o crime e defender o mundo",
+      "botaoTexto": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/8587c4c2-1c7e-4600-add5-bd0a9dda756a/compose?aspectRatio=1.78&format=webp&width=1200",
+      "url": ""
+    },
+    {
+      "id": "capa-arte",
+      "icone": "🎨",
+      "cardImagem": "img/background.jpg",
+      "cardImagemAlt": "Arte do projeto em destaque",
+      "titulo": "Projeto com Capa",
+      "resumo": "Card em formato de imagem",
+      "midiaTipo": "imagem",
+      "midiaUrl": "https://conteudo.imguol.com.br/c/entretenimento/85/2018/04/25/homem-de-ferro-3-1524693614901_v2_900x506.png",
+      "descricao": "Descrição completa que aparece dentro do modal.",
+      "botaoTexto": "Acessar Projeto",
+      "url": "https://exemplo.com"
+    }
+  ]
+}
