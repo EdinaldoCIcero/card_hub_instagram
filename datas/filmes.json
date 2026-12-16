@@ -14,17 +14,30 @@
       "url": ""
     },
     {
-      "id": "capa-arte",
-      "icone": "🎨",
-      "cardImagem": "img/background.jpg",
+      "id": "files_02",
+      "icone": "",
+      "cardImagem": "https://br.web.img2.acsta.net/pictures/15/02/24/18/27/528824.jpg",
       "cardImagemAlt": "Arte do projeto em destaque",
-      "titulo": "Projeto com Capa",
-      "resumo": "Card em formato de imagem",
+      "titulo": "Vingadores Era de Ultron",
+      "resumo": "",
       "midiaTipo": "imagem",
-      "midiaUrl": "https://conteudo.imguol.com.br/c/entretenimento/85/2018/04/25/homem-de-ferro-3-1524693614901_v2_900x506.png",
-      "descricao": "Descrição completa que aparece dentro do modal.",
-      "botaoTexto": "Acessar Projeto",
-      "url": "https://exemplo.com"
+      "midiaUrl": "https://static0.srcdn.com/wordpress/wp-content/uploads/2019/11/Avengers-Age-of-Ultron-Marvels-Biggest-Failure.jpg?q=50&fit=crop&w=798&h=407",
+      "descricao": "Vingadores: Era de Ultron é um filme de super-herói estadunidense de 2015, dirigido e escrito por Joss Whedon, que faz parte da Fase Dois do Universo Cinematográfico Marvel (UCM)",
+      "botaoTexto": "",
+      "url": ""
+    },
+    {
+      "id": "card-3",
+      "icone": "",
+      "cardImagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6bKAVw5J_6S702yHtde3KH-BnqF6lCgGE_0wAG5WqGg&s=10",
+      "cardImagemAlt": "",
+      "titulo": "Interestelar",
+      "resumo": "",
+      "midiaTipo": "imagem",
+      "midiaUrl": "https://s2-techtudo.glbimg.com/Nd_51mExf0qtZF3gDqEIB34Gh8I=/0x0:1200x700/888x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2023/y/O/BNaKruQdKqtfANFq348w/20-filme.jpg",
+      "descricao": "Interestelar (Interstellar, 2014) é um filme de ficção científica e drama dirigido por Christopher Nolan que acompanha um grupo de exploradores espaciais viajando por um buraco de minhoca perto de Saturno para encontrar um novo lar habitável para a humanidade.",
+      "botaoTexto": "",
+      "url": ""
     }
   ]
 }

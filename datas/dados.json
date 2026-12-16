@@ -25,12 +25,6 @@
       "arquivo": "datas/categoria_4.json"
     },
     {
-      "id": "jogos-favoritos",
-      "label": "Jogos",
-      "icone": "✨",
-      "arquivo": "datas/categoria_5.json"
-    },
-    {
       "id": "jogos_ps2",
       "label": "Jogo PS2",
       "icone": "✨",

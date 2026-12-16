@@ -2,15 +2,28 @@
   "cards": [
     {
       "id": "card ss",
-      "icone": "✨",
-      "cardImagem": "",
+      "icone": "",
+      "cardImagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0fMxjRck-hY6tdV_nW-SnIWjFEvO3SGjYc77oCHjPUg&s=10",
       "cardImagemAlt": "",
-      "titulo": "Demons sss",
+      "titulo": "Demon Slayer",
       "resumo": "Toque para ver detalhes",
-      "midiaTipo": "nenhum",
-      "midiaUrl": "",
-      "descricao": "",
-      "botaoTexto": "Acessar",
+      "midiaTipo": "imagem",
+      "midiaUrl": "https://m.media-amazon.com/images/S/pv-target-images/b498bcf1282098392577dffb410c4c93d9358678d599917be30b13f8c8a2a268._SX1080_FMjpg_.jpg",
+      "descricao": "Demon Slayer: Kimetsu no Yaiba é um mangá shōnen escrito e ilustrado por Koyoharu Gotōge, serializado na Weekly Shōnen Jump (Shueisha) de 15 de fevereiro de 2016 a 18 de maio de 2020 e concluído em 23 volumes tankōbon.",
+      "botaoTexto": "",
+      "url": ""
+    },
+    {
+      "id": "card-2",
+      "icone": "",
+      "cardImagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAkkDEHJpd8pvKrRh_sCWVUQU_y6K3hpOy8zstx8jW9hT84WSVV5Ewhh4&s=10",
+      "cardImagemAlt": "",
+      "titulo": "Solon Leveling",
+      "resumo": "Toque para ver detalhes",
+      "midiaTipo": "imagem",
+      "midiaUrl": "https://s2-techtudo.glbimg.com/MoULpxEOuMm7rxn5uEgEebqLOfA=/0x0:1200x675/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2024/n/a/ANvOAyTPaJQfjFnAQ5HA/filters-quality-95-format-webp-.webp",
+      "descricao": "Solo Leveling é uma série de manhwa (quadrinhos sul-coreanos) baseada na web novel escrita por Chugong, que acompanha Sung Jin-woo, um caçador de rank E considerado o mais fraco da humanidade que ganha um \"Sistema\" misterioso capaz de fazê-lo subir de nível após sobreviver a uma masmorra mortal.",
+      "botaoTexto": "",
       "url": ""
     }
   ]
