@@ -2,15 +2,15 @@
   "cards": [
     {
       "id": "card ss",
-      "icone": "✨",
-      "cardImagem": "",
+      "icone": "",
+      "cardImagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0fMxjRck-hY6tdV_nW-SnIWjFEvO3SGjYc77oCHjPUg&s=10",
       "cardImagemAlt": "",
-      "titulo": "Demons sss",
+      "titulo": "Demon Slayer",
       "resumo": "Toque para ver detalhes",
-      "midiaTipo": "nenhum",
-      "midiaUrl": "",
-      "descricao": "",
-      "botaoTexto": "Acessar",
+      "midiaTipo": "imagem",
+      "midiaUrl": "https://m.media-amazon.com/images/S/pv-target-images/b498bcf1282098392577dffb410c4c93d9358678d599917be30b13f8c8a2a268._SX1080_FMjpg_.jpg",
+      "descricao": "Demon Slayer: Kimetsu no Yaiba é um mangá shōnen escrito e ilustrado por Koyoharu Gotōge, serializado na Weekly Shōnen Jump (Shueisha) de 15 de fevereiro de 2016 a 18 de maio de 2020 e concluído em 23 volumes tankōbon.",
+      "botaoTexto": "",
       "url": ""
     }
   ]

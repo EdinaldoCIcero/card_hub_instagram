@@ -51,6 +51,19 @@
       "descricao": "Uma galeria de artes moderna, minimalista e totalmente estática, criada com HTML, CSS e JavaScript.\n\nO projeto foi desenvolvido com foco em artistas, ilustradores e desenhistas que desejam compartilhar suas obras através de um link no Instagram, GitHub Pages ou qualquer hospedagem estática.",
       "botaoTexto": "Acessar",
       "url": "https://edinaldocicero.github.io/SketchRoom_project_web/"
+    },
+    {
+      "id": "card-5",
+      "icone": "",
+      "cardImagem": "img/CardHubs_cover_meu_jogo_natal_2026.png",
+      "cardImagemAlt": "",
+      "titulo": "Cronicas da Fé : Jornada para Belém",
+      "resumo": "",
+      "midiaTipo": "imagem",
+      "midiaUrl": "img/CardHubs_backs_meu_jogo_natal_2026.png",
+      "descricao": "Sobre o Jogo\nAcompanhe Maria, José e os relatos que levam de Nazaré até Belém em uma jornada dividida em fases narrativas. Em vez de apenas avançar clicando, cada momento decisivo exige atenção às Escrituras e ao relógio — e seus erros não travam a história, mas moldam o desfecho que você vai presenciar no final.",
+      "botaoTexto": "Acessar pagina do jogo.",
+      "url": "https://atomogame-studio.itch.io/cronicas-da-f-a-jornada-para-belm"
     }
   ]
 }

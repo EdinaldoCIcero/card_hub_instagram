@@ -42,13 +42,15 @@
     {
       "id": "ferramentas",
       "icone": "🛠️",
-      "titulo": "Ferramentas & Scripts",
-      "resumo": "Utilitários e experimentos",
-      "midiaTipo": "nenhum",
-      "midiaUrl": "",
-      "descricao": "Coleção de ferramentas, testes e códigos organizados para facilitar o dia a dia de criação.",
-      "botaoTexto": "Abrir Repositório",
-      "url": "https://github.com"
+      "cardImagem": "img/cardhub_cover_SketchRoom.png",
+      "cardImagemAlt": "",
+      "titulo": "SketchRoom Web Site",
+      "resumo": "Minha galeria de desenhos.",
+      "midiaTipo": "imagem",
+      "midiaUrl": "img/cardhub_back_SketchRoom.png",
+      "descricao": "Uma galeria de artes moderna, minimalista e totalmente estática, criada com HTML, CSS e JavaScript.\n\nO projeto foi desenvolvido com foco em artistas, ilustradores e desenhistas que desejam compartilhar suas obras através de um link no Instagram, GitHub Pages ou qualquer hospedagem estática.",
+      "botaoTexto": "Acessar",
+      "url": "https://edinaldocicero.github.io/SketchRoom_project_web/"
     }
   ]
 }
