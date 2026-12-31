@@ -64,6 +64,19 @@
       "descricao": "Sobre o Jogo\nAcompanhe Maria, José e os relatos que levam de Nazaré até Belém em uma jornada dividida em fases narrativas. Em vez de apenas avançar clicando, cada momento decisivo exige atenção às Escrituras e ao relógio — e seus erros não travam a história, mas moldam o desfecho que você vai presenciar no final.",
       "botaoTexto": "Acessar pagina do jogo.",
       "url": "https://atomogame-studio.itch.io/cronicas-da-f-a-jornada-para-belm"
+    },
+    {
+      "id": "card-6",
+      "icone": "✨",
+      "cardImagem": "img/cardhub_cover_pet_site_web.png",
+      "cardImagemAlt": "",
+      "titulo": "PetSite Landing-Page Project",
+      "resumo": "Toque para ver detalhes",
+      "midiaTipo": "imagem",
+      "midiaUrl": "img/cardhub_back_pet_site_web.png",
+      "descricao": "Landing page responsiva e interativa para uma loja cuidadora de pets (banho, tosa, creche/daycare, hospedagem e passeios), construída com HTML5, CSS3 e JavaScript puro.",
+      "botaoTexto": "Acessar",
+      "url": "https://edinaldocicero.github.io/pet_web_site/"
     }
   ]
 }
